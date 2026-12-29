@@ -1,6 +1,39 @@
 # Cobaltdesk Paid Media Performance & Qualitative Insights Report
 
-A reproducible Python reporting pipeline replacing Cobaltdesk's single-metric **Rolling 4-Week CPA** chart with a multi-dimensional, statistically validated paid media report across **Meta Ads** and **Google Ads** (`2024-10-04` to `2025-06-03`, 243 calendar days).
+A reproducible Python reporting pipeline and **interactive localhost dashboard** replacing Cobaltdesk's single-metric **Rolling 4-Week CPA** chart with a multi-dimensional, statistically validated paid media report across **Meta Ads** and **Google Ads** (`2024-10-04` to `2025-06-03`, 243 calendar days).
+
+---
+
+## Quick Start: Launch & View the Interactive Dashboard
+
+You can explore the entire report interactively in your browser with date-range constraints, presets, platform/campaign/creative filters, a Raw vs. Deduplicated toggle, and downloadable tables:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run dashboard.py
+```
+
+Running `streamlit run dashboard.py` automatically prints a clickable **`http://localhost:8501`** link in your terminal and opens the dashboard with 5 interactive tabs:
+- **Executive Trends** (Monthly, Weekly, and Rolling 28-Day Spend, Conv. Value, ROAS, and CPA)
+- **CPA vs. ROAS Matrix** (interactive bubble chart exposing low-value leads)
+- **Creative & Intent Breakdown** (Meta creative formats, Google ad groups, and CSV export)
+- **Qualitative Significance** (`scipy.stats` hypothesis tests and p-values)
+- **Data Quality Audit** (Raw vs. Deduplicated daily spend comparison)
+
+*(Prefer static output? Run `python analyze_report.py` to generate all 5 PNG charts in `output/charts/` and `output/summary_metrics.json`.)*
+
+---
+
+## Qualitative Analysis & Key Findings Summary
+
+Beyond aggregate spend and CPA, we ran `scipy.stats` hypothesis tests (`α = 0.05`) across qualitative dimensions (offer intent, creative format, search intent, and seasonality):
+
+1. **Lead Magnet vs. High-Intent Offer Quality (`p = 5.78e-95`, Significant):** `Lead form | AP automation guide` looks cheap at `$135.64` CPA, but yields only **`$147.34`/lead** (`1.09x ROAS`). High-intent demo/retargeting campaigns yield **`$393.33`/lead** (`2.59x ROAS`, **2.67x higher value/lead**).
+2. **Meta Creative Format Lift (`p = 1.76e-14`, Significant):** `Social Proof (Quote)` (`4.33x ROAS`) and `Video` (`2.01x ROAS`) significantly outperform `Static` (`1.04x ROAS`) on CTR (`p = 2.08e-47`), CVR (`p = 2.40e-12`), and daily ROAS (`p = 1.76e-14`). Notably, `Video` vs. `Carousel` CTR (`1.09%` vs. `1.10%`) is **not significant** (`p = 0.538`) — Video wins on downstream conversion efficiency, not clicks.
+3. **Google Search Intent vs. YouTube Awareness (`p = 9.70e-21`, Significant):** `Search | Brand | US` (`8.02x ROAS`) and `Search | Category | AP automation` (`2.84x ROAS`) vastly outperform `YouTube | Product demo | Finance leaders` (`0.75x ROAS`). `Search | Competitors | US` drives the highest value/conversion (`$516.06`, `3.45x ROAS`).
+4. **Q4 2024 → Spring 2025 Efficiency Gains (`p < 1e-6`, Significant):** Meta ROAS improved from `0.90x → 2.24x` (`p = 8.97e-14`) and Google ROAS improved from `2.04x → 4.14x` (`p = 1.53e-07`).
 
 ---
 
@@ -109,10 +142,17 @@ Comparing Q4 2024 (`Oct–Dec 2024`) vs. Spring 2025 (`Mar–Jun 2025`):
 
 ## How to Run Locally
 
+### 1. Launch Interactive Dashboard (`http://localhost:8501`)
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+streamlit run dashboard.py
+```
+Running `streamlit run dashboard.py` automatically starts a local server and prints a clickable `http://localhost:8501` link in the terminal with interactive date constraints, platform/campaign/creative filters, a Raw vs. Deduplicated toggle, and Plotly charts.
+
+### 2. Generate Static Charts & JSON Summary (CLI)
+```bash
 python analyze_report.py
 ```
 
