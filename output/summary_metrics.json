@@ -1,0 +1,689 @@
+{
+  "audit": {
+    "meta": {
+      "raw_rows": 2440,
+      "duplicate_rows": 40,
+      "clean_rows": 2400,
+      "duplicate_dates": [
+        "2025-02-03",
+        "2025-02-04",
+        "2025-02-05",
+        "2025-02-06"
+      ],
+      "missing_dates": [
+        "2024-12-17",
+        "2024-12-18",
+        "2024-12-19"
+      ],
+      "duplicate_spend_inflated_usd": 3242.8900000000003,
+      "duplicate_conv_value_inflated_usd": 4890.83
+    },
+    "google": {
+      "raw_rows": 2187,
+      "duplicate_rows": 36,
+      "clean_rows": 2151,
+      "duplicate_dates": [
+        "2025-02-03",
+        "2025-02-04",
+        "2025-02-05",
+        "2025-02-06"
+      ],
+      "missing_dates": [
+        "2024-10-24",
+        "2024-12-17",
+        "2024-12-18",
+        "2024-12-19"
+      ],
+      "duplicate_spend_inflated_usd": 1310.3899999999999,
+      "duplicate_conv_value_inflated_usd": 4506.46
+    },
+    "date_start": "2024-10-04",
+    "date_end": "2025-06-03",
+    "calendar_days": 243
+  },
+  "overall": {
+    "platform": "Blended Total",
+    "impressions": 10240425.0,
+    "clicks": 121263.0,
+    "spend": 269668.86,
+    "conversions": 1725.81,
+    "conv_value": 624427.64,
+    "ctr_pct": 1.1842,
+    "cpc": 2.2238,
+    "cvr_pct": 1.4232,
+    "cpa": 156.2564,
+    "roas": 2.3155,
+    "value_per_conv": 361.8171
+  },
+  "by_platform": [
+    {
+      "platform": "Google Ads",
+      "impressions": 1759503,
+      "clicks": 27426,
+      "spend": 76524.81,
+      "conversions": 667.81,
+      "conv_value": 283247.76,
+      "ctr_pct": 1.5587,
+      "cpc": 2.7902,
+      "cvr_pct": 2.435,
+      "cpa": 114.5907,
+      "roas": 3.7014,
+      "value_per_conv": 424.1442
+    },
+    {
+      "platform": "Meta Ads",
+      "impressions": 8480922,
+      "clicks": 93837,
+      "spend": 193144.05,
+      "conversions": 1058.0,
+      "conv_value": 341179.88,
+      "ctr_pct": 1.1064,
+      "cpc": 2.0583,
+      "cvr_pct": 1.1275,
+      "cpa": 182.5558,
+      "roas": 1.7665,
+      "value_per_conv": 322.4763
+    }
+  ],
+  "by_campaign": [
+    {
+      "platform": "Google Ads",
+      "campaign": "Search | Brand | US",
+      "impressions": 74136,
+      "clicks": 8203,
+      "spend": 15651.32,
+      "conversions": 297.69,
+      "conv_value": 125497.84,
+      "ctr_pct": 11.0648,
+      "cpc": 1.908,
+      "cvr_pct": 3.629,
+      "cpa": 52.5759,
+      "roas": 8.0184,
+      "value_per_conv": 421.5722
+    },
+    {
+      "platform": "Google Ads",
+      "campaign": "Search | Competitors | US",
+      "impressions": 89243,
+      "clicks": 4027,
+      "spend": 21987.53,
+      "conversions": 146.98,
+      "conv_value": 75850.32,
+      "ctr_pct": 4.5124,
+      "cpc": 5.46,
+      "cvr_pct": 3.6499,
+      "cpa": 149.5954,
+      "roas": 3.4497,
+      "value_per_conv": 516.0588
+    },
+    {
+      "platform": "Google Ads",
+      "campaign": "Search | Category | AP automation",
+      "impressions": 121442,
+      "clicks": 6351,
+      "spend": 25255.26,
+      "conversions": 189.36,
+      "conv_value": 71687.15,
+      "ctr_pct": 5.2297,
+      "cpc": 3.9766,
+      "cvr_pct": 2.9816,
+      "cpa": 133.3717,
+      "roas": 2.8385,
+      "value_per_conv": 378.576
+    },
+    {
+      "platform": "Google Ads",
+      "campaign": "YouTube | Product demo | Finance leaders",
+      "impressions": 1474682,
+      "clicks": 8845,
+      "spend": 13630.7,
+      "conversions": 33.78,
+      "conv_value": 10212.45,
+      "ctr_pct": 0.5998,
+      "cpc": 1.5411,
+      "cvr_pct": 0.3819,
+      "cpa": 403.5139,
+      "roas": 0.7492,
+      "value_per_conv": 302.3224
+    },
+    {
+      "platform": "Meta Ads",
+      "campaign": "Retargeting | Site visitors 30d",
+      "impressions": 838326,
+      "clicks": 13458,
+      "spend": 37377.09,
+      "conversions": 371.0,
+      "conv_value": 156712.42,
+      "ctr_pct": 1.6053,
+      "cpc": 2.7773,
+      "cvr_pct": 2.7567,
+      "cpa": 100.7469,
+      "roas": 4.1927,
+      "value_per_conv": 422.4054
+    },
+    {
+      "platform": "Meta Ads",
+      "campaign": "Prospecting | Lookalike 1% demo requests",
+      "impressions": 2883972,
+      "clicks": 31806,
+      "spend": 68628.94,
+      "conversions": 328.0,
+      "conv_value": 118226.44,
+      "ctr_pct": 1.1029,
+      "cpc": 2.1577,
+      "cvr_pct": 1.0313,
+      "cpa": 209.2346,
+      "roas": 1.7227,
+      "value_per_conv": 360.4465
+    },
+    {
+      "platform": "Meta Ads",
+      "campaign": "Lead form | AP automation guide",
+      "impressions": 1881597,
+      "clicks": 22611,
+      "spend": 39064.6,
+      "conversions": 288.0,
+      "conv_value": 42432.63,
+      "ctr_pct": 1.2017,
+      "cpc": 1.7277,
+      "cvr_pct": 1.2737,
+      "cpa": 135.641,
+      "roas": 1.0862,
+      "value_per_conv": 147.3355
+    },
+    {
+      "platform": "Meta Ads",
+      "campaign": "Prospecting | Finance ops interests",
+      "impressions": 2877027,
+      "clicks": 25962,
+      "spend": 48073.42,
+      "conversions": 71.0,
+      "conv_value": 23808.39,
+      "ctr_pct": 0.9024,
+      "cpc": 1.8517,
+      "cvr_pct": 0.2735,
+      "cpa": 677.0904,
+      "roas": 0.4953,
+      "value_per_conv": 335.3294
+    }
+  ],
+  "meta_by_creative_format": [
+    {
+      "creative_format": "Social Proof (Quote)",
+      "impressions": 417876,
+      "clicks": 6722,
+      "spend": 18664.27,
+      "conversions": 189,
+      "conv_value": 80900.13,
+      "ctr_pct": 1.6086,
+      "cpc": 2.7766,
+      "cvr_pct": 2.8117,
+      "cpa": 98.7528,
+      "roas": 4.3345,
+      "value_per_conv": 428.043
+    },
+    {
+      "creative_format": "Video",
+      "impressions": 3117188,
+      "clicks": 34064,
+      "spend": 74204.38,
+      "conversions": 387,
+      "conv_value": 149053.82,
+      "ctr_pct": 1.0928,
+      "cpc": 2.1784,
+      "cvr_pct": 1.1361,
+      "cpa": 191.7426,
+      "roas": 2.0087,
+      "value_per_conv": 385.152
+    },
+    {
+      "creative_format": "Carousel",
+      "impressions": 577426,
+      "clicks": 6363,
+      "spend": 13740.02,
+      "conversions": 55,
+      "conv_value": 19555.65,
+      "ctr_pct": 1.102,
+      "cpc": 2.1594,
+      "cvr_pct": 0.8644,
+      "cpa": 249.8185,
+      "roas": 1.4233,
+      "value_per_conv": 355.5573
+    },
+    {
+      "creative_format": "Lead Magnet (Guide)",
+      "impressions": 1881597,
+      "clicks": 22611,
+      "spend": 39064.6,
+      "conversions": 288,
+      "conv_value": 42432.63,
+      "ctr_pct": 1.2017,
+      "cpc": 1.7277,
+      "cvr_pct": 1.2737,
+      "cpa": 135.641,
+      "roas": 1.0862,
+      "value_per_conv": 147.3355
+    },
+    {
+      "creative_format": "Static",
+      "impressions": 2486835,
+      "clicks": 24077,
+      "spend": 47470.78,
+      "conversions": 139,
+      "conv_value": 49237.65,
+      "ctr_pct": 0.9682,
+      "cpc": 1.9716,
+      "cvr_pct": 0.5773,
+      "cpa": 341.5164,
+      "roas": 1.0372,
+      "value_per_conv": 354.2277
+    }
+  ],
+  "meta_by_ad": [
+    {
+      "creative": "Customer quote \u2013 Halvorsen Group",
+      "creative_format": "Social Proof (Quote)",
+      "impressions": 417876,
+      "clicks": 6722,
+      "spend": 18664.27,
+      "conversions": 189,
+      "conv_value": 80900.13,
+      "ctr_pct": 1.6086,
+      "cpc": 2.7766,
+      "cvr_pct": 2.8117,
+      "cpa": 98.7528,
+      "roas": 4.3345,
+      "value_per_conv": 428.043
+    },
+    {
+      "creative": "Demo walkthrough 45s",
+      "creative_format": "Video",
+      "impressions": 420450,
+      "clicks": 6736,
+      "spend": 18712.82,
+      "conversions": 182,
+      "conv_value": 75812.29,
+      "ctr_pct": 1.6021,
+      "cpc": 2.778,
+      "cvr_pct": 2.7019,
+      "cpa": 102.8177,
+      "roas": 4.0514,
+      "value_per_conv": 416.551
+    },
+    {
+      "creative": "Founder video \u2013 Close the books faster",
+      "creative_format": "Video",
+      "impressions": 1439850,
+      "clicks": 15920,
+      "spend": 34356.66,
+      "conversions": 181,
+      "conv_value": 65285.52,
+      "ctr_pct": 1.1057,
+      "cpc": 2.1581,
+      "cvr_pct": 1.1369,
+      "cpa": 189.8158,
+      "roas": 1.9002,
+      "value_per_conv": 360.6935
+    },
+    {
+      "creative": "Static \u2013 Three days to close",
+      "creative_format": "Static",
+      "impressions": 866696,
+      "clicks": 9523,
+      "spend": 20532.26,
+      "conversions": 92,
+      "conv_value": 33385.27,
+      "ctr_pct": 1.0988,
+      "cpc": 2.1561,
+      "cvr_pct": 0.9661,
+      "cpa": 223.1767,
+      "roas": 1.626,
+      "value_per_conv": 362.8834
+    },
+    {
+      "creative": "Carousel \u2013 Before and after",
+      "creative_format": "Carousel",
+      "impressions": 577426,
+      "clicks": 6363,
+      "spend": 13740.02,
+      "conversions": 55,
+      "conv_value": 19555.65,
+      "ctr_pct": 1.102,
+      "cpc": 2.1594,
+      "cvr_pct": 0.8644,
+      "cpa": 249.8185,
+      "roas": 1.4233,
+      "value_per_conv": 355.5573
+    },
+    {
+      "creative": "Guide cover \u2013 2025 AP benchmark",
+      "creative_format": "Lead Magnet (Guide)",
+      "impressions": 1881597,
+      "clicks": 22611,
+      "spend": 39064.6,
+      "conversions": 288,
+      "conv_value": 42432.63,
+      "ctr_pct": 1.2017,
+      "cpc": 1.7277,
+      "cvr_pct": 1.2737,
+      "cpa": 135.641,
+      "roas": 1.0862,
+      "value_per_conv": 147.3355
+    },
+    {
+      "creative": "Static \u2013 Stop chasing approvals",
+      "creative_format": "Static",
+      "impressions": 1620139,
+      "clicks": 14554,
+      "spend": 26938.52,
+      "conversions": 47,
+      "conv_value": 15852.38,
+      "ctr_pct": 0.8983,
+      "cpc": 1.8509,
+      "cvr_pct": 0.3229,
+      "cpa": 573.16,
+      "roas": 0.5885,
+      "value_per_conv": 337.2847
+    },
+    {
+      "creative": "Video \u2013 Demo walkthrough",
+      "creative_format": "Video",
+      "impressions": 1256888,
+      "clicks": 11408,
+      "spend": 21134.9,
+      "conversions": 24,
+      "conv_value": 7956.01,
+      "ctr_pct": 0.9076,
+      "cpc": 1.8526,
+      "cvr_pct": 0.2104,
+      "cpa": 880.6208,
+      "roas": 0.3764,
+      "value_per_conv": 331.5004
+    }
+  ],
+  "google_by_ad_group": [
+    {
+      "campaign": "Search | Brand | US",
+      "ad_group": "Brand \u2013 Exact",
+      "impressions": 59262,
+      "clicks": 6553,
+      "spend": 12515.38,
+      "conversions": 239.5,
+      "conv_value": 101083.16,
+      "ctr_pct": 11.0577,
+      "cpc": 1.9099,
+      "cvr_pct": 3.6548,
+      "cpa": 52.2563,
+      "roas": 8.0767,
+      "value_per_conv": 422.0591
+    },
+    {
+      "campaign": "Search | Brand | US",
+      "ad_group": "Brand \u2013 Misspellings",
+      "impressions": 14874,
+      "clicks": 1650,
+      "spend": 3135.94,
+      "conversions": 58.19,
+      "conv_value": 24414.68,
+      "ctr_pct": 11.0932,
+      "cpc": 1.9006,
+      "cvr_pct": 3.5267,
+      "cpa": 53.8914,
+      "roas": 7.7854,
+      "value_per_conv": 419.5683
+    },
+    {
+      "campaign": "Search | Competitors | US",
+      "ad_group": "Competitor alternatives",
+      "impressions": 48498,
+      "clicks": 2213,
+      "spend": 12068.0,
+      "conversions": 81.25,
+      "conv_value": 42055.72,
+      "ctr_pct": 4.5631,
+      "cpc": 5.4532,
+      "cvr_pct": 3.6715,
+      "cpa": 148.5292,
+      "roas": 3.4849,
+      "value_per_conv": 517.6089
+    },
+    {
+      "campaign": "Search | Competitors | US",
+      "ad_group": "Competitor comparisons",
+      "impressions": 40745,
+      "clicks": 1814,
+      "spend": 9919.53,
+      "conversions": 65.73,
+      "conv_value": 33794.6,
+      "ctr_pct": 4.4521,
+      "cpc": 5.4683,
+      "cvr_pct": 3.6235,
+      "cpa": 150.9133,
+      "roas": 3.4069,
+      "value_per_conv": 514.1427
+    },
+    {
+      "campaign": "Search | Category | AP automation",
+      "ad_group": "AP automation software",
+      "impressions": 54975,
+      "clicks": 2867,
+      "spend": 11390.41,
+      "conversions": 89.21,
+      "conv_value": 33683.83,
+      "ctr_pct": 5.2151,
+      "cpc": 3.9729,
+      "cvr_pct": 3.1116,
+      "cpa": 127.6809,
+      "roas": 2.9572,
+      "value_per_conv": 377.5791
+    },
+    {
+      "campaign": "Search | Category | AP automation",
+      "ad_group": "Three-way matching",
+      "impressions": 24424,
+      "clicks": 1263,
+      "spend": 5047.23,
+      "conversions": 38.05,
+      "conv_value": 14324.3,
+      "ctr_pct": 5.1711,
+      "cpc": 3.9962,
+      "cvr_pct": 3.0127,
+      "cpa": 132.6473,
+      "roas": 2.8381,
+      "value_per_conv": 376.4599
+    },
+    {
+      "campaign": "Search | Category | AP automation",
+      "ad_group": "Invoice processing software",
+      "impressions": 42043,
+      "clicks": 2221,
+      "spend": 8817.62,
+      "conversions": 62.1,
+      "conv_value": 23679.02,
+      "ctr_pct": 5.2827,
+      "cpc": 3.9701,
+      "cvr_pct": 2.796,
+      "cpa": 141.9907,
+      "roas": 2.6854,
+      "value_per_conv": 381.3047
+    },
+    {
+      "campaign": "YouTube | Product demo | Finance leaders",
+      "ad_group": "Demo 60s \u2013 Customer lists",
+      "impressions": 594322,
+      "clicks": 3541,
+      "spend": 5460.64,
+      "conversions": 13.67,
+      "conv_value": 4155.3,
+      "ctr_pct": 0.5958,
+      "cpc": 1.5421,
+      "cvr_pct": 0.386,
+      "cpa": 399.4616,
+      "roas": 0.761,
+      "value_per_conv": 303.9722
+    },
+    {
+      "campaign": "YouTube | Product demo | Finance leaders",
+      "ad_group": "Demo 60s \u2013 In-market finance software",
+      "impressions": 880360,
+      "clicks": 5304,
+      "spend": 8170.06,
+      "conversions": 20.11,
+      "conv_value": 6057.15,
+      "ctr_pct": 0.6025,
+      "cpc": 1.5404,
+      "cvr_pct": 0.3791,
+      "cpa": 406.2685,
+      "roas": 0.7414,
+      "value_per_conv": 301.2009
+    }
+  ],
+  "qualitative_tests": {
+    "meta_lead_form_vs_high_intent": {
+      "lead_form_cpa": 135.64097222222222,
+      "high_intent_cpa": 151.6538340486409,
+      "lead_form_value_per_lead": 147.33552083333336,
+      "high_intent_value_per_lead": 393.33170243204574,
+      "lead_form_roas": 1.0862169329776832,
+      "high_intent_roas": 2.5936152877341034,
+      "value_per_lead_test": {
+        "t_stat": 115.16539154041051,
+        "t_p_value": 0.0,
+        "u_stat": 107724.0,
+        "u_p_value": 5.7797867261984144e-95
+      },
+      "daily_roas_test": {
+        "t_stat": 8.84695132540855,
+        "t_p_value": 4.792540869579793e-17,
+        "u_stat": 39776.5,
+        "u_p_value": 4.031876599901455e-13
+      },
+      "cvr_z_test": {
+        "z_stat": -2.775350162576282,
+        "p_value": 0.0055142301960242526
+      },
+      "retargeting_roas": 4.192739991262028,
+      "lal_demo_roas": 1.7226907482470222
+    },
+    "meta_creative_formats": {
+      "summary": {
+        "Carousel": {
+          "impressions": 577426,
+          "clicks": 6363,
+          "spend": 13740.02,
+          "conversions": 55,
+          "conv_value": 19555.65,
+          "ctr_pct": 1.102,
+          "cpc": 2.1594,
+          "cvr_pct": 0.8644,
+          "cpa": 249.8185,
+          "roas": 1.4233,
+          "value_per_conv": 355.5573
+        },
+        "Social Proof (Quote)": {
+          "impressions": 417876,
+          "clicks": 6722,
+          "spend": 18664.27,
+          "conversions": 189,
+          "conv_value": 80900.13,
+          "ctr_pct": 1.6086,
+          "cpc": 2.7766,
+          "cvr_pct": 2.8117,
+          "cpa": 98.7528,
+          "roas": 4.3345,
+          "value_per_conv": 428.043
+        },
+        "Static": {
+          "impressions": 2486835,
+          "clicks": 24077,
+          "spend": 47470.78,
+          "conversions": 139,
+          "conv_value": 49237.65,
+          "ctr_pct": 0.9682,
+          "cpc": 1.9716,
+          "cvr_pct": 0.5773,
+          "cpa": 341.5164,
+          "roas": 1.0372,
+          "value_per_conv": 354.2277
+        },
+        "Video": {
+          "impressions": 3117188,
+          "clicks": 34064,
+          "spend": 74204.38,
+          "conversions": 387,
+          "conv_value": 149053.82,
+          "ctr_pct": 1.0928,
+          "cpc": 2.1784,
+          "cvr_pct": 1.1361,
+          "cpa": 191.7426,
+          "roas": 2.0087,
+          "value_per_conv": 385.152
+        }
+      },
+      "video_vs_static_ctr_z_test": {
+        "z_stat": 14.46275782581866,
+        "p_value": 2.0828230335003538e-47
+      },
+      "video_vs_static_cvr_z_test": {
+        "z_stat": 7.009261295874246,
+        "p_value": 2.395796570122882e-12
+      },
+      "video_vs_static_roas_test": {
+        "t_stat": 6.9657607861970074,
+        "t_p_value": 1.1182875495524668e-11,
+        "u_stat": 39891.5,
+        "u_p_value": 1.7580263767045855e-14
+      },
+      "video_vs_carousel_ctr_z_test": {
+        "z_stat": -0.6158959133311526,
+        "p_value": 0.5379632189297134
+      }
+    },
+    "google_campaign_intent": {
+      "brand_vs_category_cvr_z_test": {
+        "z_stat": 2.1538978270543367,
+        "p_value": 0.03124818541734796
+      },
+      "brand_vs_category_roas_test": {
+        "t_stat": 8.274670450604543,
+        "t_p_value": 5.002585373049346e-15,
+        "u_stat": 40100.0,
+        "u_p_value": 1.5156052863055845e-14
+      },
+      "category_vs_competitors_roas_test": {
+        "t_stat": -2.0439863920644563,
+        "t_p_value": 0.04153949699249115,
+        "u_stat": 26349.0,
+        "u_p_value": 0.14081512286929512
+      },
+      "category_vs_youtube_roas_test": {
+        "t_stat": 10.970691254075609,
+        "t_p_value": 1.8248618312424836e-23,
+        "u_stat": 42577.0,
+        "u_p_value": 9.702954864107639e-21
+      }
+    },
+    "temporal_shift_q4_vs_spring": {
+      "meta_early_roas": 0.9035974157408513,
+      "meta_late_roas": 2.2419869226210363,
+      "meta_early_cpa": 309.1765648854962,
+      "meta_late_cpa": 146.64556509299004,
+      "meta_roas_test": {
+        "t_stat": 8.263780993078262,
+        "t_p_value": 5.0377928650261127e-14,
+        "u_stat": 6707.5,
+        "u_p_value": 8.96524900146159e-14
+      },
+      "google_early_roas": 2.039113397526039,
+      "google_late_roas": 4.142189069863999,
+      "google_early_cpa": 207.95974781765273,
+      "google_late_cpa": 102.18808124739738,
+      "google_roas_test": {
+        "t_stat": 3.807562591477696,
+        "t_p_value": 0.0001965421141142332,
+        "u_stat": 5854.5,
+        "u_p_value": 1.5300694591404945e-07
+      }
+    }
+  }
+}
